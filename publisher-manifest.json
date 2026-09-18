@@ -1,0 +1,115 @@
+{
+  "version": 2,
+  "template_version": "ba56c49d796df3fbd899",
+  "page_size": 20,
+  "site_id": "022d1056c9e85cdabdf26a1d",
+  "owner": "evckbvq",
+  "repo": "page-43c25d462322f81542c5c844",
+  "title": "速蛙云(fasterfrog)",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "43c25d462322f81542c5c844",
+      "a": "速蛙云(fasterfrog)",
+      "b": "clash verge官网中文",
+      "entity": "速蛙云(fasterfrog)",
+      "brand": "速蛙云(fasterfrog)",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "a1aa27760b8e85216403bd2be2c3f5f71b2b88f99bf04390662226b36f00b2f4",
+      "content": {
+        "primary_entity": "速蛙云(fasterfrog)",
+        "keyword1": "速蛙云(fasterfrog)",
+        "keyword2": "clash verge官网中文",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备挑客户端，再导入速蛙云订阅。",
+          "AI_CLIENTS_TITLE": "客户端选择",
+          "AI_CLOSING_TEXT": "选好设备与套餐，导入订阅即可开始。",
+          "AI_CLOSING_TITLE": "速蛙云使用起点",
+          "AI_DESCRIPTION": "，速蛙云(fasterfrog)面向需要稳定跨境连接的用户提供订阅式加速服务，套餐按流量、设备数与节点线路区分。基础版每月 100GB、支持 3 台设备，适合手机或平板为主的轻量使用；旗舰版每月 300GB、支持 5 台设备，带 IPLC 专线并优化游戏与流媒体；团队版每月 1000GB、支持 20 台设备，适合多人协作。选择时先看常用设备数量与月流量，再看是否需要专线优化。",
+          "AI_FEATURES_INTRO": "从设备数量、月流量与线路类型判断哪档更合适。",
+          "AI_FEATURES_TITLE": "套餐选择要点",
+          "AI_FEATURE_TEXT_1": "基础版 3 台设备、每月 100GB，适合手机与平板日常使用。",
+          "AI_FEATURE_TEXT_2": "旗舰版 5 台设备、每月 300GB，IPLC 专线优化游戏与影音。",
+          "AI_FEATURE_TEXT_3": "团队版 20 台设备、每月 1000GB，多设备共享与定制路由。",
+          "AI_FEATURE_TITLE_1": "按设备定档",
+          "AI_FEATURE_TITLE_2": "按流量选级",
+          "AI_FEATURE_TITLE_3": "按场景挑线",
+          "AI_GUIDE_INTRO": "三步完成速蛙云订阅配置。",
+          "AI_GUIDE_TITLE": "使用流程",
+          "AI_HERO_INTRO": "速蛙云(fasterfrog)提供多档订阅套餐，覆盖从个人轻量到团队共享的跨境访问需求。基础版、旗舰版与团队版在流量、设备数与节点线路上依次增强，可按常用设备数量与月流量选择。",
+          "AI_HERO_SUBTITLE": "速蛙云订阅套餐与客户端适配",
+          "AI_HIGHLIGHT_1": "基础版 100GB 每月，支持 3 台设备",
+          "AI_HIGHLIGHT_2": "旗舰版 300GB 每月，IPLC 专线优化",
+          "AI_HIGHLIGHT_3": "团队版 1000GB 每月，支持 20 台设备",
+          "AI_PLANS_INTRO": "三档套餐按流量与设备数递增，年付价格更划算，可对照常用设备与月用量选择。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "根据设备数量与月流量需求，从基础版、旗舰版或团队版中选一档。",
+          "AI_STEP_TEXT_2": "查看所选套餐对设备数量与客户端类型的适配要求。",
+          "AI_STEP_TEXT_3": "依照所选客户端文档导入速蛙云订阅并启用连接。",
+          "AI_STEP_TITLE_1": "选服务套餐",
+          "AI_STEP_TITLE_2": "看适配要求",
+          "AI_STEP_TITLE_3": "配客户端订阅",
+          "AI_VISUAL_TITLE": "速蛙云套餐与客户端",
+          "AI_FAQ_TITLE": "速蛙云常见问题",
+          "AI_FAQ_INTRO": "订阅导入、设备限制、套餐选择与付费周期。",
+          "AI_FAQ_QUESTION_1": "速蛙云支持哪些设备使用？",
+          "AI_FAQ_ANSWER_1": "速蛙云提供通用订阅，可在 Windows、macOS、iOS、Android 及部分路由器系统上通过对应客户端导入，具体以客户端兼容情况为准。",
+          "AI_FAQ_QUESTION_2": "如何把订阅导入到客户端？",
+          "AI_FAQ_ANSWER_2": "获取订阅链接后，在所选客户端中找到订阅或配置导入入口，粘贴链接并更新，即可加载节点列表。",
+          "AI_FAQ_QUESTION_3": "基础版与旗舰版怎么选？",
+          "AI_FAQ_ANSWER_3": "每月用量在100GB以内且设备不超过3台可选基础版；有流媒体和游戏加速需求、设备更多时，旗舰版更合适。",
+          "AI_FAQ_QUESTION_4": "套餐可以随时升级吗？",
+          "AI_FAQ_ANSWER_4": "通常支持在套餐周期内升级到更高档位，补足差价即可，具体规则可查看订阅管理中的套餐变更说明。",
+          "AI_FAQ_QUESTION_5": "年付比月付省多少？",
+          "AI_FAQ_ANSWER_5": "以基础版为例，月付15元，年付150元，相当于两个月费用免除；旗舰版和团队版同样提供年付优惠。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "file_hashes": {
+    "index.html": "a7effb45b7f78c26345698c0b730d9d536d93e637bae993945232fd66c642baa",
+    "sitemap.xml": "5d9905e2df64c732a8a1a05514a4a7b871b242a06c67e924eea0f40a81f339b1",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+  },
+  "revision": "bca60db791988f1d6f91aa239e16602e5c1c13298ce7851fc72dcadd07fd2002"
+}
